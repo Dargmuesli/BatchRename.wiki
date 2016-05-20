@@ -10,11 +10,11 @@ Einfach mit [7zip](http://www.7-zip.de/) oder [Winrar](http://www.winrar.de/) en
 
 Das Programm zum Organisieren von vielen Dateien!
 
-- Letztes Update: `21.09.2014 04:14` / `0.9.7.9`
-- Typ: `Komprimiertes Archiv im ZIP Format`
-- Größe: `789.6 KB`
+- Letztes Update: `20.05.2016 03:44` / `1.0.0.0`
+- Typ: `Installer`
+- Größe: `783 KB`
 
-[BatchRename_0.9.7.9.zip]()
+[BatchRename-1.0-Setup.exe](https://github.com/Dargmuesli/BatchRename/raw/master/BatchRename-1.0-Setup.exe)
 
 
 ***
