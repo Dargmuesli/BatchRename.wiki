@@ -1,14 +1,10 @@
 #Funktionen
 
-Mit Batchrename kannst du deine Dateien anhand eines von dir bestimmten Formates umbenennen und sortieren.
+Mit BatchRename kannst du deine Dateien anhand eines von dir bestimmten Formates umbenennen und sortieren lassen.
 
 ##Derzeitige Funktionen:
 
-###Registrierung
-- Mit E-Mail-Adresse
-- Mit Facebook
-
-###Umbenennung
+###Umbenennen
 - Nach EXIF-Daten
 - Nach Datum der letzten Änderung
 - Mit variablem Format
@@ -19,6 +15,7 @@ Mit Batchrename kannst du deine Dateien anhand eines von dir bestimmten Formates
 - Nach Datum der letzten Änderung
 - Mit festem Format (`/Jahr/Monat/`)
 - Kopieren oder Verschieben
+- Überschreiben oder Duplizieren
 
 ###Anderes
 - Umfassende Kompatibilität
@@ -27,9 +24,8 @@ Mit Batchrename kannst du deine Dateien anhand eines von dir bestimmten Formates
   - Musik
   - Videos
   - Zoner Photo-Studio Sicherungsdateien
-- Vorschau & Statusleiste
-- Unterschiedliche Skins
-- Selbstständiges Updaten
+- Statusleiste
+- Selbstständige Updates
 
 ##Kommende Funktionen
 - Siehe [Issues](https://github.com/Dargmuesli/BatchRename/issues)
