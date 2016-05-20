@@ -2,6 +2,32 @@
 
 Hier findest du Informationen über veröffentlichte Updates!
 
+##v. 1.0.0.0 - (20.05.2016)
+###Endlich: Das "Appdate"!
+- Neuer Splashscreen
+- App ähnliches Layout
+ - Fließende Übergänge
+ - Minimalistisches Design
+ - Flache Schaltflächen
+ - Eingabeoptimierung
+ - Neuer Dateitypdialog
+ - Aussagekräftige Statusleiste
+- Das Umbenennen und Sortieren kann einzeln aktiviert werden
+- Ein- und auszuschließende Dateiendungen können frei konfiguriert werden
+- Zielordner können für Bilder, Dokumente, Musik und Videos angegeben werden
+- Quelldateien können verschoben oder kopiert werden
+- Zieldateien können überschrieben oder dupliziert werden
+- Umfangreiche Einstellungen
+ - Einstellungen zurücksetzen
+ - Web-Hilfe öffnen
+ - Den Splashscreen ab- und anschalten
+ - Den Log anzeigen und löschen
+ - Meldungen ab- und anschalten
+ - Feedback zurücksetzen
+ - Update suchen
+ - Anwendungsinformationen anzeigen
+- Komplette Neustrukturierung des Codes
+
 ##v. 0.9.7.9 - (07.09.2014)
 ###Sommerupdate!
 - Professionelleres Design
