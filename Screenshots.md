@@ -1,20 +1,22 @@
 #Screenshots
 
-![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/begruessungsbild.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/splashscreen.png)
 
-![Registrieren](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/registrieren.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/welcome.png)
 
-![Hauptprogramm](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/hauptprogramm.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/format.png)
 
-![Sortieren](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/sortieren.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/filetype.png)
 
-![Pattern](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/pattern.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/filetypes.png)
 
-![Log](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/log.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/sorting.png)
 
-![Über](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/ueber.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/settingsone.png)
 
-![Update](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/update.png)
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/settingstwo.png)
+
+![Begruessungsbild](http://jonas-thelemann.de/portfolio/visualbasic/batchrename/layout/protocol.png)
 
 ***
 
